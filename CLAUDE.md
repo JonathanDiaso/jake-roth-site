@@ -1,5 +1,7 @@
 # Jake Roth agent site
 
+limit: 30 lines.
+
 Personal site for a Pink Realty agent in Colorado Springs, with Dave Ramsey ELP compliance. Repo `JonathanDiaso/jake-roth-site` (**public**: never commit anything private).
 
 Cross-project rules: `~/Brain/Playbook.md` (loaded in every session). This project's brain page: `~/Brain/Projects/Jake.md`. Sister project: `~/Projects/Pink` (its `docs/ANTI_PATTERNS.md` applies here too).
